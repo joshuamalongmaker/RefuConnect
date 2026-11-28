@@ -54,4 +54,8 @@ Run from `backend/`:
 ```bash
 make run
 ```
+## Authors: Invinciblers_Group
+1. Joshua malong tech lead
+2. Katrina Athian researcher
+3. kevin ck UI/UX
 Then open `http://localhost:8080/`.
